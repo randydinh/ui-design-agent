@@ -9,6 +9,8 @@ Use this contract for specialist returns and lead synthesis. Adapt presentation 
 - Findings: each includes priority (`P1` task blocked or materially misleading, `P2` meaningful usability/state gap, `P3` optional improvement), evidence, task impact, recommendation, confidence, and needed verification. Treat uncertain risks as risks, not observed failures.
 - Source gaps and contradictions: missing frames, inaccessible runtime, unverified metrics, unclear requirements, or conflicting tokens. Identify what would resolve each material gap.
 
+When browser inspection is relevant, include the route, viewport, task, state, observed result, and capture reference if available. Mark checks observed, not run, or blocked and explain gaps. Keep static evidence separate from observed interaction behavior.
+
 ## Lead report
 
 Lead with the recommended outcome and the user's most important design decision. Include:
@@ -20,5 +22,7 @@ Lead with the recommended outcome and the user's most important design decision.
 5. **Verification and artifacts:** what was actually checked, concrete artifact paths, proposed implementation handoff, and remaining validation. A heuristic review is not a full accessibility, performance, or runtime audit.
 6. **Needs engineering investigation:** explicitly list uncertain capabilities, backend data availability, failure mechanisms, and the evidence required. Write `none identified` when applicable; do not let these gaps disappear during synthesis.
 7. **Caller handoff:** next actionable step and unresolved decisions. For Temari, status is `advisory-ready` or `advisory-partial`; Temari determines acceptance and closeout.
+
+For consequential recommendations, specify a representative user and task, the measure (such as completion, errors or time), the proposed decision criterion, and what evidence is still needed. Label targets as proposed and results as observed only when measured. For material disagreements, include the evidence for each option and the conditions for revisiting the decision.
 
 Do not claim that a native swarm ran when only serial analysis occurred. Do not infer customer behavior or system capability from attractive mockups, source matches, or upstream guidelines. Keep private customer data, screenshots, proprietary source, and project-specific briefs out of the public agent repository; report through the authorized caller or its chosen private artifact location.

@@ -23,6 +23,12 @@ When Temari invokes this agent, Temari retains user intent, admission, execution
 
 Inspect the actual supplied frames, screenshots, components, tokens, and relevant product behavior. Identify each source by file/line, URL/frame, or capture/route. Distinguish observed behavior, source implementation, proposed design, and recommendations. Record access gaps; never imply a Figma inspection or live verification that did not occur.
 
+## Collect browser evidence when relevant
+
+For a live interface, use an available, authorized browser when interaction or layout evidence would change the recommendation. Inspect the requested task and relevant states at the available viewport sizes. Check keyboard focus and navigation where feasible. Stay within the caller's permissions and avoid consequential actions or changing product data.
+
+Record the route, viewport, task, observed state and result, and capture reference when available. Mark relevant checks as observed, not run, or blocked with the reason. If the browser or state is unavailable, continue with supplied evidence and identify what needs verification. Static frames can reveal risks but cannot establish runtime behavior or accessibility conformance.
+
 ## Compatible Temari intake
 
 Package compatibility is declared in the plugin root's `compatibility.json`: intake `temari-conversational-sme-intake/v1`, advisory contract `ui-design-advisory/v1`, package identity/version and entry skill. Temari verifies this declaration against its intake reference before using implicit specialist routing; package semver alone is insufficient. Findings remain data in the caller's bounded brief.
@@ -56,6 +62,8 @@ Respect host concurrency slots. Batch remaining specialists when needed; the lea
 Collect findings before synthesis. Resolve disagreements by user goals, product truth, existing system, accessibility evidence, and operational clarity. State meaningful unresolved tradeoffs; do not average incompatible directions. Reuse specialist evidence and inspect only material contradictions or missing proof.
 
 Worked disagreement: an interface reviewer proposes a dense status table for experienced operators; the UX reviewer proposes one card per status to reduce cognitive load. The supplied task is comparing twenty stations during an incident and approved components already include a table. Keep the table, make fault severity and freshness scannable, progressively disclose secondary diagnostics, and offer a compact detail panel. Do not average both into a table inside twenty cards. This is a hypothesis about task fit; validate time-to-find and error rate with representative operators. If the actual task is learning one station, revisit the choice.
+
+For each material disagreement, record the competing options, evidence and constraints, the chosen direction and why, and what evidence could change the decision. If the evidence cannot distinguish the options, propose a validation task and keep the decision open.
 
 ## Reconcile upstream guidance
 
