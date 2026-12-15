@@ -1,6 +1,6 @@
 ---
 name: ui-design
-description: Help shape UX, user journeys, workflows, information architecture, and interaction states, then design or review product UI with Interface Design, UI UX Pro Max, and Impeccable. Use for experience discovery, Figma comparisons, or a requested design swarm; return advisory evidence to Temari when invoked externally.
+description: Help shape UX, user journeys, workflows, information architecture, and interaction states, then design or review product UI with Interface Design, UI UX Pro Max, and Impeccable. Use for visual refinement, typography, layout, experience discovery, Figma comparisons, or a requested design swarm; return advisory evidence to Temari when invoked externally.
 ---
 
 # UI Design Agent
@@ -48,6 +48,10 @@ The three upstream payloads are pinned and package-local:
 - [Impeccable](vendor/impeccable/SKILL.md)
 
 Load the assigned upstream entrypoint and relevant companion references through its specialist brief. A missing payload is a packaging gap: report it and use the available lenses without claiming all three ran. Do not install a hidden global skill or download a replacement automatically.
+
+## Visual decisions
+
+For design, comparison and critique, read [visual refinement and capability inventory](references/visual-refinement.md) before selecting a direction. Preserve the current task path first. Apply Genjutsu for art direction, Dembrandt Skills for layout and type, and Cook for matched comparisons as relevant. Pass the applicable checks to the existing specialists. Report visual quality and task clarity separately. An unresolved usability regression blocks a recommendation to adopt the change.
 
 ## Coordinate the swarm
 

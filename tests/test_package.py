@@ -26,7 +26,22 @@ class PackageTests(unittest.TestCase):
         with self.assertRaises(verify.VerificationError):
             verify.verify(self.root)
     def test_original_package(self):
-        self.assertEqual(verify.verify(self.root)['version'], '0.1.0')
+        self.assertEqual(verify.verify(self.root)['version'], '0.2.0')
+    def test_visual_route(self):
+        skill = self.root / 'skills/ui-design'
+        guide = 'visual-refinement.md'
+        for f in [skill / 'SKILL.md', skill / 'references/report-contract.md']:
+            self.assertIn(guide, f.read_text())
+        body = (skill / 'references' / guide).read_text()
+        for name in ('Genjutsu', 'Dembrandt Skills', 'Cook', 'task clarity'):
+            self.assertIn(name, body)
+        self.assertEqual(body.count('/tree/'), 3)
+
+    def test_visual_guide_missing(self):
+        (self.root / 'skills/ui-design/references/visual-refinement.md').unlink()
+        verify.write_inventory(self.root)
+        self.assertRejected()
+
     def test_vendor_tampered(self):
         (self.root / 'skills/ui-design/vendor/interface-design/SKILL.md').write_text('modified')
         self.assertRejected()
