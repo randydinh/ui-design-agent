@@ -4,6 +4,10 @@ A standalone advisory UI/UX specialist for Codex and Temari. It helps users shap
 
 Use the coordinator directly with `$ui-design`. It can use three permitted read-only workers for a requested swarm or apply the same lenses serially when workers are unavailable. Workers inherit the host model. This package supplies briefs, not globally registered custom agent roles.
 
+## Visual refinement
+
+Version 0.2.0 adds local Genjutsu, Dembrandt Skills and Cook methods to the existing three specialists. See the [capability inventory](plugins/ui-design-agent/skills/ui-design/references/visual-refinement.md) for triggers, source revisions, limits and usability checks. No additional runtime is installed. Use the full reviewed commit for this version.
+
 ## Install from GitHub
 
 Give Temari this repository URL: **https://github.com/randydinh/ui-design-agent** and ask it to install a reviewed release. Installation requires Git, Python 3.10+, and a Codex CLI with plugin marketplace and app-server support. No API key, MCP service, Impeccable binary, hooks, or global upstream-skill installation is required.
@@ -13,7 +17,7 @@ The installer must come from a checkout you have reviewed. It does not execute a
 ```sh
 git clone https://github.com/randydinh/ui-design-agent.git
 cd ui-design-agent
-python3 scripts/install.py --ref v0.1.0
+python3 scripts/install.py --ref "${REVIEWED_COMMIT:?Set the reviewed 40-character commit}"
 ```
 
 An exact `vMAJOR.MINOR.PATCH` tag resolves to an immutable Git commit before inspection; mutable branch names, short hashes, and `HEAD` are refused. A tag can move: the **chosen Git commit is the trust anchor**. The lockfiles detect corruption relative to that reviewed commit; a remote author could change both files and hashes, so a self-hash is not proof of trustworthiness. Review source changes before updating.
@@ -25,7 +29,7 @@ To change an already registered pin, first inspect `codex plugin list --marketpl
 For isolated installation evidence:
 
 ```sh
-python3 scripts/install.py --ref v0.1.0 --codex-home /absolute/path/to/temporary-codex-home
+python3 scripts/install.py --ref "${REVIEWED_COMMIT:?Set the reviewed 40-character commit}" --codex-home /absolute/path/to/temporary-codex-home
 ```
 
 Default installation uses the current user's Codex home. It makes the skill available to new chats on that host; each execution host requires its own installation. Start a new chat after installation. **Catalog availability does not prove automatic Temari selection.** Automatic routing requires Temari's compatible `temari-conversational-sme-intake/v1` entry, which must check [compatibility.json](plugins/ui-design-agent/compatibility.json). A mismatch is a visible gap, with direct-request advisory use as the fallback. This repository does not itself modify Temari's policy, protected workers, QA evaluator, or acceptance store.

@@ -11,6 +11,8 @@ Use this contract for specialist returns and lead synthesis. Adapt presentation 
 
 When browser inspection is relevant, include the route, viewport, task, state, observed result, and capture reference if available. Mark checks observed, not run, or blocked and explain gaps. Keep static evidence separate from observed interaction behavior.
 
+For visual work use the [capability inventory](visual-refinement.md). Keep a compact record of capability, trigger, applied decision or evidence, and any relevant skip or blocker. Distinguish available, read, applied, and independently checked. In comparisons report separate visual and task verdicts, the preserved baseline strength, and any unresolved regression. Include the record for audits or benchmarks. Keep ordinary answers proportionate.
+
 ## Lead report
 
 Lead with the recommended outcome and the user's most important design decision. Include:
